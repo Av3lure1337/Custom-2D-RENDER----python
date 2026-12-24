@@ -1,6 +1,6 @@
-##🇷🇺 Русская версия##
+##🇷🇺 Русская версия
 
-##🎨 Custom 2D Render (Python)##
+##🎨 Custom 2D Render (Python)
 
     Мини движок 2D графики и физики на чистом Python: NumPy + Win32 API, без pygame и сторонних библиотек.
 
