@@ -1,6 +1,6 @@
-##🇷🇺 Русская версия
+## 🇷🇺 Русская версия
 
-##🎨 Custom 2D Render (Python)
+## 🎨 Custom 2D Render (Python)
 
     Мини движок 2D графики и физики на чистом Python: NumPy + Win32 API, без pygame и сторонних библиотек.
 
@@ -28,8 +28,9 @@ Python 3.x | NumPy | Windows | MIT License
 Откроется окно 800×600 с 1000 цветных прямоугольников, которые летают и отскакивают от стен. В консоли обновляется FPS.
 
 
-##🇬🇧 English version##
-##🎨 Custom 2D Render (Python)##
+## 🇬🇧 English version
+
+## 🎨 Custom 2D Render (Python)
 
     A tiny 2D graphics and physics engine written in pure Python: NumPy + Win32 API, no pygame or third party libraries.
 
